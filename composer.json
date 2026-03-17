@@ -1,0 +1,49 @@
+{
+    "name": "renzojohnson/whatsapp-webhook",
+    "description": "Lightweight WhatsApp Cloud API webhook parser. Typed notifications for messages, statuses, and errors. HMAC signature verification. Zero dependencies.",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://renzojohnson.com",
+    "keywords": [
+        "whatsapp",
+        "whatsapp-cloud-api",
+        "whatsapp-webhook",
+        "webhook",
+        "whatsapp-business",
+        "meta",
+        "php"
+    ],
+    "authors": [
+        {
+            "name": "Renzo Johnson",
+            "homepage": "https://renzojohnson.com",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/renzojohnson/whatsapp-webhook/issues",
+        "source": "https://github.com/renzojohnson/whatsapp-webhook"
+    },
+    "require": {
+        "php": "^8.4",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0 || ^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "RenzoJohnson\\WhatsAppWebhook\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "RenzoJohnson\\WhatsAppWebhook\\Tests\\": "tests/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "sort-packages": true
+    }
+}
